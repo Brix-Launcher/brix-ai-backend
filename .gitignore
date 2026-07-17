@@ -20,3 +20,5 @@ local.properties
 BrixServerDiagnosis.txt
 YAHAN_OUTPUT_WALA_EXACT_KT_PATH
 test-search-request.json
+
+Deploy-BrixAI-Render.ps1
