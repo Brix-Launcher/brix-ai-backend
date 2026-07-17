@@ -1,0 +1,17 @@
+﻿node_modules/
+.env
+.env.*
+!.env.example
+app/build/
+.gradle/
+build/
+uploads/
+*.jks
+*.keystore
+*.backup
+*.backup-*
+*.log
+*debug*.txt
+signing-key-details.txt
+Start-BrixAI.ps1
+tmp/

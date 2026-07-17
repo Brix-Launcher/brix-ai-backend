@@ -1,0 +1,6 @@
+{
+  "name": "Brix AI",
+  "description": "Premium multi-turn AI chat application with projects, memory, and custom instructions by Finix Studios",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
