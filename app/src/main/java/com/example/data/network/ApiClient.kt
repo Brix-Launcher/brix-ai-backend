@@ -37,7 +37,7 @@ object ApiClient {
 
 
     private fun getAppBaseUrl(): String {
-        val configuredUrl = "https://brix-ai-backend.onrender.com"
+        val configuredUrl = "https://brix-ai-backend-hkhn.onrender.com"
             .trim()
             .trimEnd('/')
         if (configuredUrl.isBlank() || configuredUrl == "null") {
@@ -551,6 +551,7 @@ Blast off! ðŸš€
         }
     }
 }
+
 
 
 
