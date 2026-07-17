@@ -15,3 +15,8 @@ uploads/
 signing-key-details.txt
 Start-BrixAI.ps1
 tmp/
+.idea/
+local.properties
+BrixServerDiagnosis.txt
+YAHAN_OUTPUT_WALA_EXACT_KT_PATH
+test-search-request.json
